@@ -1,4 +1,4 @@
-mitmproxy==0.17
+mitmproxy==12.2.2
 click==6.6
 peewee==2.8.1
 ipwhois==0.13.0
